@@ -24,3 +24,5 @@ Fix service quality in North first, since it's both the top-revenue and top-canc
 
 # Tools: 
 Excel (XLOOKUP, structured tables, pivot tables, slicers, dashboard)
+
+<img width="1345" height="504" alt="Amazon Sales" src="https://github.com/user-attachments/assets/400d4edc-e15f-4f41-b3c9-ff850f89d16c" />
